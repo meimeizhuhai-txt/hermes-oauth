@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hermes Google Workspace Connector</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { max-width: 46rem; margin: 0 auto; padding: 3rem 1.25rem 4rem;
+         font: 16px/1.7 -apple-system, "Segoe UI", "Noto Sans TC", sans-serif;
+         color: #1c1c1e; background: #fff; }
+  h1 { font-size: 1.6rem; margin-bottom: .25rem; }
+  .sub { color: #6b7280; margin-top: 0; }
+  h2 { font-size: 1.1rem; margin-top: 2rem; }
+  ul { padding-left: 1.2rem; }
+  code { background: #f3f4f6; padding: .1rem .35rem; border-radius: 4px; font-size: .9em; }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #e5e7eb;
+           color: #6b7280; font-size: .9rem; }
+  a { color: #0b62d6; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e5e7eb; background: #111214; }
+    code { background: #26282c; }
+    footer { border-color: #2c2f34; }
+    a { color: #79b8ff; }
+  }
+</style>
+</head>
+<body>
+<h1>Hermes Google Workspace Connector</h1>
+<p class="sub">一個個人自用的桌面工具，讓你本機的 Hermes AI 代理存取自己的 Google Drive、Sheets 與 Docs。</p>
+
+<h2>這個應用程式做什麼</h2>
+<p>Hermes 是一個跑在使用者自己電腦上的 AI 代理。這個 OAuth 用戶端讓 Hermes 能以使用者本人的身分操作自己的 Google 雲端檔案，例如：</p>
+<ul>
+  <li>在 Google Drive 中搜尋、讀取、上傳、下載與整理檔案</li>
+  <li>讀寫 Google Sheets 試算表的儲存格內容</li>
+  <li>讀取、建立與附加內容到 Google Docs 文件</li>
+</ul>
+
+<h2>運作方式</h2>
+<p>整個程式在使用者的本機執行，沒有伺服器端。授權後取得的 OAuth 權杖只存放在使用者自己電腦上的檔案（<code>google_token.json</code>），所有 Google API 請求都由本機直接發出。沒有任何資料會被傳送到第三方。</p>
+
+<h2>使用範圍</h2>
+<p>僅供使用者本人使用（個人用途），不對外提供服務。</p>
+
+<footer>
+  <p>
+    <a href="privacy.html">隱私權政策</a> ·
+    <a href="terms.html">服務條款</a> ·
+    聯絡：<a href="mailto:meimeizhuhai@gmail.com">meimeizhuhai@gmail.com</a>
+  </p>
+</footer>
+</body>
+</html>
